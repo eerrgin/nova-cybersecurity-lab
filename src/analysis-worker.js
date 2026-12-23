@@ -1,0 +1,1 @@
+import{analyzeEvents}from"./engine.js";self.addEventListener("message",e=>{const{id,events}=e.data||{};try{self.postMessage({id,result:analyzeEvents(events||[])});}catch(err){self.postMessage({id,error:String(err)});}});
